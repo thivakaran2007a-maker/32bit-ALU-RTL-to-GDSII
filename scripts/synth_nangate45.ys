@@ -1,0 +1,26 @@
+# Read RTL
+read_verilog rtl/alu32.v
+
+# Check hierarchy
+hierarchy -check -top alu32
+
+# Generic synthesis
+synth -top alu32 -noabc
+
+# Map flip-flops
+dfflibmap -liberty lib/NangateOpenCellLibrary_typical.lib
+
+# Map combinational logic
+abc -liberty lib/NangateOpenCellLibrary_typical.lib
+
+# Remove unused logic
+clean
+
+# Generate area and cell statistics
+stat -liberty lib/NangateOpenCellLibrary_typical.lib
+
+# Save mapped gate-level netlist
+write_verilog -noattr -noexpr synth/alu32_mapped.v
+
+# Save mapped JSON
+write_json synth/alu32_mapped.json

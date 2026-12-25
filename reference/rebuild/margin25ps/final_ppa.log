@@ -1,0 +1,141 @@
+OpenROAD 26Q4-3723-ge545fa7c8a 
+Features included (+) or not (-): -GPU +GUI
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+[INFO ORD-0030] Using 4 thread(s).
+STARTING PARASITIC EXTRACTION
+[INFO RCX-0431] Defined process_corner X with ext_model_index 0
+[INFO RCX-0029] Defined extraction corner X
+[WARNING RCX-0514] The ext_model_file option is deprecated. Use set_extraction_rules_file command instead.
+[INFO RCX-0435] Reading extraction model file lib/rcx_patterns.rules ...
+[INFO RCX-0436] RC segment generation alu32 (max_merge_res 50.0) ...
+[INFO RCX-0040] Final 5920 rc segments
+[INFO RCX-0439] Coupling Cap extraction alu32 ...
+[INFO RCX-0440] Coupling threshhold is 0.1000 fF, coupling capacitance less than 0.1000 fF will be grounded.
+[INFO RCX-0442] 47% of 11910 wires extracted
+[INFO RCX-0442] 100% of 11910 wires extracted
+[INFO RCX-0045] Extract 1841 nets, 7729 rsegs, 7729 caps, 18633 ccs
+[INFO RCX-0443] 1841 nets finished
+PARASITIC EXTRACTION COMPLETED
+===== SETUP TIMING =====
+Startpoint: _2131_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: _2225_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: max
+
+    Delay      Time   Description
+-------------------------------------------------------------
+   0.0000    0.0000   clock clk (rise edge)
+   0.0898    0.0898   clock network delay (propagated)
+   0.0000    0.0898 ^ _2131_/CK (DFF_X1)
+   0.0969    0.1868 v _2131_/Q (DFF_X1)
+   0.9370    1.1238 ^ _1129_/ZN (NOR3_X1)
+   0.0427    1.1665 v _1309_/ZN (NAND2_X1)
+   0.0557    1.2222 ^ _1310_/ZN (OAI21_X1)
+   0.0510    1.2731 ^ _1322_/ZN (XNOR2_X1)
+   0.0289    1.3020 v _1325_/ZN (AOI211_X1)
+   0.1258    1.4277 ^ _1327_/ZN (OAI33_X1)
+   0.0378    1.4656 v _1329_/ZN (OAI211_X1)
+   0.0593    1.5249 ^ _1330_/ZN (AOI21_X1)
+   0.0332    1.5582 v _1332_/ZN (OAI21_X1)
+   0.0449    1.6031 v _1334_/ZN (AND3_X1)
+   0.1292    1.7323 ^ _1336_/ZN (OAI33_X1)
+   0.0420    1.7743 v _1338_/ZN (OAI211_X1)
+   0.0513    1.8256 v _1340_/ZN (AND3_X1)
+   0.1322    1.9578 ^ _1342_/ZN (OAI33_X1)
+   0.0474    2.0052 v _1344_/ZN (OAI211_X1)
+   0.0586    2.0638 v _1346_/ZN (AND3_X1)
+   0.1146    2.1783 ^ _1348_/ZN (OAI33_X1)
+   0.0419    2.2203 v _1349_/ZN (AOI21_X1)
+   0.0518    2.2721 ^ _1351_/ZN (OAI211_X1)
+   0.0665    2.3386 ^ _1352_/ZN (AND3_X1)
+   0.0435    2.3821 v _1354_/ZN (OAI33_X1)
+   0.0519    2.4340 ^ _1356_/ZN (OAI211_X1)
+   0.0571    2.4912 ^ _1358_/ZN (AND3_X1)
+   0.0347    2.5258 v _1360_/ZN (OAI33_X1)
+   0.0620    2.5878 ^ _1361_/ZN (OAI21_X1)
+   0.0477    2.6355 ^ _1440_/ZN (XNOR2_X1)
+   0.0205    2.6560 v _1498_/ZN (AOI211_X1)
+   0.0796    2.7355 ^ _1499_/ZN (AOI21_X1)
+   0.0016    2.7371 ^ _2225_/D (DFF_X1)
+             2.7371   data arrival time
+
+  10.0000   10.0000   clock clk (rise edge)
+   0.0913   10.0913   clock network delay (propagated)
+  -0.2000    9.8913   clock uncertainty
+   0.0000    9.8913   clock reconvergence pessimism
+             9.8913 ^ _2225_/CK (DFF_X1)
+  -0.0392    9.8521   library setup time
+             9.8521   data required time
+-------------------------------------------------------------
+             9.8521   data required time
+            -2.7371   data arrival time
+-------------------------------------------------------------
+             7.1150   slack (MET)
+
+
+===== HOLD TIMING =====
+Startpoint: b[29] (input port clocked by clk)
+Endpoint: _2161_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: min
+
+    Delay      Time   Description
+-------------------------------------------------------------
+   0.0000    0.0000   clock clk (rise edge)
+   0.0000    0.0000   clock network delay (propagated)
+   0.0000    0.0000 ^ input external delay
+   0.0000    0.0000 ^ b[29] (in)
+   0.0182    0.0182 ^ hold528/Z (BUF_X1)
+   0.0201    0.0383 ^ hold386/Z (BUF_X1)
+   0.0201    0.0584 ^ hold130/Z (BUF_X1)
+   0.0200    0.0784 ^ hold387/Z (BUF_X1)
+   0.0316    0.1101 ^ _2074_/ZN (AND2_X1)
+   0.0236    0.1336 ^ hold388/Z (BUF_X1)
+   0.0224    0.1560 ^ hold131/Z (BUF_X1)
+   0.0231    0.1791 ^ hold389/Z (BUF_X1)
+   0.0001    0.1792 ^ _2161_/D (DFF_X1)
+             0.1792   data arrival time
+
+   0.0000    0.0000   clock clk (rise edge)
+   0.0910    0.0910   clock network delay (propagated)
+   0.0500    0.1410   clock uncertainty
+   0.0000    0.1410   clock reconvergence pessimism
+             0.1410 ^ _2161_/CK (DFF_X1)
+   0.0111    0.1521   library hold time
+             0.1521   data required time
+-------------------------------------------------------------
+             0.1521   data required time
+            -0.1792   data arrival time
+-------------------------------------------------------------
+             0.0271   slack (MET)
+
+
+===== TIMING SUMMARY =====
+wns max 0.00
+wns min 0.00
+tns max 0.00
+tns min 0.00
+Group                  Internal  Switching    Leakage      Total
+                          Power      Power      Power      Power (Watts)
+----------------------------------------------------------------
+Sequential             5.61e-05   9.64e-06   7.80e-06   7.36e-05  32.2%
+Combinational          4.32e-05   3.30e-05   3.80e-05   1.14e-04  50.0%
+Clock                  1.54e-05   2.44e-05   7.34e-07   4.05e-05  17.8%
+Macro                  0.00e+00   0.00e+00   0.00e+00   0.00e+00   0.0%
+Pad                    0.00e+00   0.00e+00   0.00e+00   0.00e+00   0.0%
+----------------------------------------------------------------
+Total                  1.15e-04   6.70e-05   4.65e-05   2.28e-04 100.0%
+                          50.3%      29.4%      20.4%
+Clock clk
+   0.09 source latency _2165_/CK ^
+  -0.09 target latency _2210_/CK ^
+   0.20 clock uncertainty
+   0.00 CRPR
+--------------
+   0.20 setup skew
+
+[INFO PSM-0040] All shapes on net VDD are connected.
+[INFO PSM-0040] All shapes on net VSS are connected.
+Design area 2079 um^2 52% utilization.
+POST ROUTE TIMING ANALYSIS COMPLETED

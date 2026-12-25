@@ -1,0 +1,20 @@
+name: ALU32 checks
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install simulation dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y iverilog python3-venv
+          python3 -m venv .venv
+          .venv/bin/python -m pip install -r requirements.txt
+      - name: Check RTL and reference layout
+        run: |
+          source .venv/bin/activate
+          bash sim.sh
+          bash verify.sh

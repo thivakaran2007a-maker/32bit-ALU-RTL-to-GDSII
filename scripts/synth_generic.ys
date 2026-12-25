@@ -1,0 +1,20 @@
+# Read Verilog RTL
+read_verilog rtl/alu32.v
+
+# Check design hierarchy
+hierarchy -check -top alu32
+
+# Perform generic synthesis
+synth -top alu32
+
+# Check design consistency
+check -assert
+
+# Display hardware statistics
+stat
+
+# Save synthesized netlist
+write_verilog -noattr synth/alu32_generic.v
+
+# Save design in JSON format
+write_json synth/alu32_generic.json

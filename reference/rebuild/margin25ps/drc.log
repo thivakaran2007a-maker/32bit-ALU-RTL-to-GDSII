@@ -1,0 +1,7 @@
+Reading gds/alu32_filled.gds ..
+    0.1s FEOL checks
+    2.3s BEOL checks
+    5.7s Off-grid checks
+    5.7s ANTENNA checks
+    6.1s Writing report database: reports/alu32_filled_drc.lyrdb ..
+    6.1s Total violations: 0

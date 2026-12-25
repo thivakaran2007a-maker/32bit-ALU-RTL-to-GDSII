@@ -1,0 +1,7 @@
+1424 non-filler instances, 1583 fillers
+35 standard-cell masters match the library on layers 1-23 datatype 0
+103 ports, 1594 expected groups with probes
+missing probes 0 []
+split nets 0 []
+shorts 0 []
+PASS metal connectivity at sampled pins only. Transistor LVS remains pending.

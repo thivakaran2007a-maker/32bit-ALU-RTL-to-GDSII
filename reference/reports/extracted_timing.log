@@ -1,0 +1,136 @@
+OpenROAD 26Q4-3723-ge545fa7c8a 
+Features included (+) or not (-): -GPU +GUI
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+STARTING PARASITIC EXTRACTION
+[INFO RCX-0431] Defined process_corner X with ext_model_index 0
+[INFO RCX-0029] Defined extraction corner X
+[WARNING RCX-0514] The ext_model_file option is deprecated. Use set_extraction_rules_file command instead.
+[INFO RCX-0435] Reading extraction model file lib/rcx_patterns.rules ...
+[INFO RCX-0436] RC segment generation alu32 (max_merge_res 50.0) ...
+[INFO RCX-0040] Final 5474 rc segments
+[INFO RCX-0439] Coupling Cap extraction alu32 ...
+[INFO RCX-0440] Coupling threshhold is 0.1000 fF, coupling capacitance less than 0.1000 fF will be grounded.
+[INFO RCX-0442] 47% of 10735 wires extracted
+[INFO RCX-0442] 100% of 10735 wires extracted
+[INFO RCX-0045] Extract 1585 nets, 7027 rsegs, 7027 caps, 16405 ccs
+[INFO RCX-0443] 1585 nets finished
+Found 39 unannotated drivers.
+ _1981_/QN
+ _1982_/QN
+ _1983_/QN
+ _1984_/QN
+ _1985_/QN
+ _1986_/QN
+ _1987_/QN
+ _1988_/QN
+ _1989_/QN
+ _1990_/QN
+ _1991_/QN
+ _1992_/QN
+ _1993_/QN
+ _1994_/QN
+ _1995_/QN
+ _1996_/QN
+ _1997_/QN
+ _1998_/QN
+ _1999_/QN
+ _2000_/QN
+ _2001_/QN
+ _2002_/QN
+ _2003_/QN
+ _2004_/QN
+ _2005_/QN
+ _2006_/QN
+ _2007_/QN
+ _2008_/QN
+ _2009_/QN
+ _2010_/QN
+ _2011_/QN
+ _2012_/QN
+ clkload0/ZN
+ clkload1/ZN
+ clkload2/ZN
+ clkload3/ZN
+ clkload4/ZN
+ clkload5/ZN
+ clkload6/ZN
+Found 0 partially unannotated drivers.
+PARASITIC EXTRACTION COMPLETED
+===== SETUP TIMING =====
+Startpoint: rst (input port clocked by clk)
+Endpoint: _2037_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: max
+
+    Delay      Time   Description
+-------------------------------------------------------------
+   0.0000    0.0000   clock clk (rise edge)
+   0.0000    0.0000   clock network delay (propagated)
+   2.0000    2.0000 v input external delay
+   0.0000    2.0000 v rst (in)
+   0.0221    2.0221 v hold6/Z (CLKBUF_X1)
+   0.0365    2.0586 v hold3/Z (CLKBUF_X1)
+   0.1997    2.2583 ^ _1008_/ZN (INV_X1)
+   0.0784    2.3367 ^ _1938_/ZN (AND2_X1)
+   0.0372    2.3739 ^ hold335/Z (CLKBUF_X1)
+   0.0422    2.4161 ^ hold134/Z (CLKBUF_X1)
+   0.0008    2.4169 ^ _2037_/D (DFF_X1)
+             2.4169   data arrival time
+
+  10.0000   10.0000   clock clk (rise edge)
+   0.0937   10.0937   clock network delay (propagated)
+  -0.2000    9.8937   clock uncertainty
+   0.0000    9.8937   clock reconvergence pessimism
+             9.8937 ^ _2037_/CK (DFF_X1)
+  -0.0311    9.8625   library setup time
+             9.8625   data required time
+-------------------------------------------------------------
+             9.8625   data required time
+            -2.4169   data arrival time
+-------------------------------------------------------------
+             7.4456   slack (MET)
+
+
+===== HOLD TIMING =====
+Startpoint: a[12] (input port clocked by clk)
+Endpoint: _2025_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: min
+
+    Delay      Time   Description
+-------------------------------------------------------------
+   0.0000    0.0000   clock clk (rise edge)
+   0.0000    0.0000   clock network delay (propagated)
+   0.0000    0.0000 ^ input external delay
+   0.0000    0.0000 ^ a[12] (in)
+   0.0224    0.0224 ^ hold150/Z (CLKBUF_X1)
+   0.0255    0.0480 ^ hold21/Z (CLKBUF_X1)
+   0.0259    0.0739 ^ hold151/Z (CLKBUF_X1)
+   0.0280    0.1019 ^ _1926_/ZN (AND2_X1)
+   0.0251    0.1271 ^ hold152/Z (CLKBUF_X1)
+   0.0272    0.1542 ^ hold22/Z (CLKBUF_X1)
+   0.0000    0.1543 ^ _2025_/D (DFF_X1)
+             0.1543   data arrival time
+
+   0.0000    0.0000   clock clk (rise edge)
+   0.0924    0.0924   clock network delay (propagated)
+   0.0500    0.1424   clock uncertainty
+   0.0000    0.1424   clock reconvergence pessimism
+             0.1424 ^ _2025_/CK (DFF_X1)
+   0.0112    0.1536   library hold time
+             0.1536   data required time
+-------------------------------------------------------------
+             0.1536   data required time
+            -0.1543   data arrival time
+-------------------------------------------------------------
+             0.0007   slack (MET)
+
+
+===== TIMING SUMMARY =====
+wns max 0.00
+wns min 0.00
+tns max 0.00
+tns min 0.00
+Design area 1938 um^2 48% utilization.
+POST ROUTE TIMING ANALYSIS COMPLETED
